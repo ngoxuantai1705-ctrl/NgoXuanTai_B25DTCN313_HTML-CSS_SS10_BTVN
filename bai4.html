@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<style>
+    .flex-container {
+
+    
+  width: 900px;
+  margin: auto;
+  background-color: #ccc;
+
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+
+  justify-content: center; 
+    }
+
+.flex-items {
+  width: 280px;            
+}
+
+.flex-items img {
+  width: 100%;
+  height: 200px;
+    
+  border-radius: 10px;
+}
+@media (max-width: 900px) {
+  .flex-items {
+    width: calc((100% - 20px) / 2);
+  }
+}
+@media (max-width: 600px) {
+  .flex-items {
+    width: 100%;
+  }
+}
+
+</style>
+<body>
+    <section class="flex-container">
+        <div class="flex-items"><img src="./banh1.png" alt=""></div>
+        <div class="flex-items"><img src="./banh2.png" alt=""></div>
+        <div class="flex-items"><img src="./banh3.png" alt=""></div>
+        <div class="flex-items"><img src="./banh4.png" alt=""></div>
+        <div class="flex-items"><img src="./banh5.png" alt=""></div>
+        <div class="flex-items"><img src="./banh6.png" alt=""></div>
+    </section>
+</body>
+</html>

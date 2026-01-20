@@ -1,0 +1,265 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Segoe UI", sans-serif;
+}
+
+body {
+    background-color: #f7f4ee;
+    color: #222;
+}
+
+.hero {
+    height: 70vh;
+    background: url("./GrilledMeat.png") center / cover no-repeat;
+    position: relative;
+}
+
+.hero-overlay {
+    position: absolute;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.45);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    color: white;
+    text-align: center;
+}
+
+.hero-overlay h1 {
+    font-size: 42px;
+    font-weight: 700;
+    margin-bottom: 10px;
+}
+
+.hero-overlay p {
+    font-size: 16px;
+    max-width: 600px;
+}
+
+.main {
+    padding: 60px 40px;
+}
+
+.card-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 24px;
+    max-width: 1200px;
+    margin: auto;
+}
+
+.main_card {
+    background: white;
+    border-radius: 14px;
+    overflow: hidden;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.12);
+    transition: transform 0.3s ease;
+    text-align: center;
+}
+
+.main_card:hover {
+    transform: translateY(-6px);
+}
+
+.main_card img {
+    width: 100%;
+    height: 160px;
+    object-fit: cover;
+}
+
+.main_card h3 {
+    font-size: 16px;
+    margin: 14px 10px 6px;
+    font-weight: 600;
+}
+
+.main_card p {
+    font-size: 13px;
+    color: #666;
+    margin-bottom: 14px;
+}
+
+/* Can giua hang cuoi */
+.card-grid .main_card:nth-child(5) {
+    grid-column: 2 / 3;
+}
+.card-grid .main_card:nth-child(6) {
+    grid-column: 3 / 4;
+}
+.card-grid .main_card:nth-child(7) {
+    grid-column: 4 / 5;
+}
+
+.reservation {
+    background: #8b0000;
+    color: white;
+    text-align: center;
+    padding: 60px 20px;
+}
+
+.reservation h2 {
+    font-size: 28px;
+    margin-bottom: 8px;
+}
+
+.reservation p {
+    font-size: 14px;
+    margin-bottom: 24px;
+}
+
+.reservation-form {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 12px;
+    max-width: 700px;
+    margin: auto;
+}
+
+.reservation-form input,
+.reservation-form select {
+    padding: 10px;
+    border-radius: 6px;
+    border: none;
+    outline: none;
+}
+
+.reservation-form button {
+    grid-column: 1 / -1;
+    padding: 12px;
+    background: #fff;
+    color: #8b0000;
+    font-weight: 600;
+    border-radius: 20px;
+    border: none;
+    cursor: pointer;
+}
+
+.reservation-form button:hover {
+    background: #f2f2f2;
+}
+
+.footer {
+    background: #111;
+    color: #ccc;
+    text-align: center;
+    padding: 14px;
+    font-size: 12px;
+}
+
+@media (max-width: 1024px) {
+    .card-grid {
+        grid-template-columns: repeat(3, 1fr);
+    }
+}
+
+@media (max-width: 768px) {
+    .card-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .reservation-form {
+        grid-template-columns: 1fr;
+    }
+}
+</style>
+
+<body>
+
+<div id="app">
+
+<header class="hero">
+    <div class="hero-overlay">
+        <h1>Dat Ban Tai La Belle Epoque</h1>
+        <p>Trai nghiem khong gian Fine Dining sang trong va dich vu hoan hao.</p>
+    </div>
+</header>
+
+<main class="main">
+    <div class="card-grid">
+
+        <div class="main_card">
+            <img src="./a1.png">
+            <h3>Khong Gian Chinh</h3>
+            <p>Sang trong voi anh sang am ap</p>
+        </div>
+
+        <div class="main_card">
+            <img src="./a2.png">
+            <h3>Ban Tiec Tinh Te</h3>
+            <p>Bo do an cao cap va bo tri hoan hao</p>
+        </div>
+
+        <div class="main_card">
+            <img src="./a3.png">
+            <h3>Mon An Nghe Thuat</h3>
+            <p>Plating dinh cao tu dau bep</p>
+        </div>
+
+        <div class="main_card">
+            <img src="./a4.png">
+            <h3>Mon Chinh Cao Cap</h3>
+            <p>Nguyen lieu tuoi va sang tao</p>
+        </div>
+
+        <div class="main_card">
+            <img src="./a5.png">
+            <h3>Ban An Lang Man</h3>
+            <p>Nen, hoa va khong khi rieng tu</p>
+        </div>
+
+        <div class="main_card">
+            <img src="./banh1.png">
+            <h3>Bep Mo Hien Dai</h3>
+            <p>Xem dau bep che bien truc tiep</p>
+        </div>
+
+        <div class="main_card">
+            <img src="./banh2.png">
+            <h3>Mon Trang Mieng Tinh Te</h3>
+            <p>Edible flowers va plating nghe thuat</p>
+        </div>
+
+    </div>
+</main>
+
+<section class="reservation">
+    <h2>Dat Ban Ngay Hom Nay</h2>
+    <p>Chung toi se lien he xac nhan trong vong 1 gio.</p>
+
+    <form class="reservation-form">
+        <input type="text" placeholder="Ho va ten">
+        <input type="tel" placeholder="So dien thoai">
+        <input type="email" placeholder="Email">
+        <input type="date">
+        <input type="time">
+        <select>
+            <option>So luong khach</option>
+            <option>1-2</option>
+            <option>3-4</option>
+            <option>5-6</option>
+            <option>7+</option>
+        </select>
+        <button>Gui Yeu Cau Dat Ban</button>
+    </form>
+</section>
+
+<footer class="footer">
+    <p>&copy; 2024 La Belle Epoque - Fine Dining Restaurant. All rights reserved.</p>
+</footer>
+
+</div>
+
+</body>
+</html>

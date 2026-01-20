@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Food Blog</title>
+</head>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    font-size: 16px;
+}
+
+/* ===== HEADER ===== */
+.header {
+    width: 100%;
+    height: 97px;
+    background-color: #1e1e1e;
+    color: #ffffff;
+    display: flex;
+    justify-content: space-between;
+    padding: 0 40px;
+    align-items: center;
+}
+
+.logo {
+    color: #D4AF37;
+    font-size: 32px;
+    font-weight: 700;
+}
+
+.list-link {
+    display: flex;
+    gap: 20px;
+}
+
+.link {
+    color: #dddddd;
+    text-decoration: none;
+    font-size: 18px;
+    font-weight: 700;
+}
+
+/* ===== MAIN ===== */
+.main {
+    background-color: #f9f9f9;
+    padding: 60px 40px;
+}
+
+.list-card {
+    display: flex;
+    gap: 40px;
+}
+
+.class-item {
+    background-color: #ffffff;
+    border-radius: 15px;
+    box-shadow: 0 8px 30px rgba(0,0,0,0.15);
+    padding: 40px;
+}
+
+.food-name {
+    font-size: 27.6px;
+    font-weight: bold;
+    margin-bottom: 10px;
+    color: #d4af37;
+}
+
+.food-description {
+    font-size: 17.7px;
+    line-height: 28.8px;
+    font-weight: 700;
+    margin-bottom: 34px;
+    color: #555555;
+}
+
+.food-image {
+    width: 500px;
+    height: 300px;
+    object-fit: cover;
+    border-radius: 15px;
+}
+
+/* ===== FOOTER ===== */
+.footer {
+    display: flex;
+    height: 78px;
+    background-color: #1e1e1e;
+    color: #dddddd;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 40px;
+}
+
+.footer-item a {
+    color: #dddddd;
+    text-decoration: none;
+    margin-left: 20px;
+}
+</style>
+
+<body>
+<div id="app">
+
+    <!-- HEADER -->
+    <header class="header"> 
+        <h3 class="logo">Food Blog</h3>
+        <div class="list-link">
+            <a class="link" href="">Home</a>
+            <a class="link" href="">Recipes</a>
+            <a class="link" href="">Menu</a>
+            <a class="link" href="">Contact</a>
+        </div>
+    </header>
+
+    <!-- MAIN -->
+    <main class="main">
+        <section class="list-card">
+
+            <div class="class-item">
+                <div class="food-name">Mon khai vi</div>
+                <p class="food-description">
+                    Appetizer (mon khai vi) la mon an hoac do uong nho, nhe
+                    nhang phuc vu truoc bua chinh nham kich thich vi giac,
+                    "danh thuc" su them an cho cac mon tiep theo trong bua
+                    tiec. Chung co the nong hoac lanh, khau phan nho, va co
+                    o nhieu nen am thuc khac nhau, giup mo dau bua an mot
+                    cach hap dan.
+                </p>
+                <img class="food-image" src="./banh1.png" alt="">
+            </div>
+
+            <div class="class-item">
+                <div class="food-name">Mon chinh</div>
+                <p class="food-description">
+                    Main course (mon chinh) la phan quan trong nhat trong
+                    bua an nhieu mon. Mon chinh cung cap dinh duong va
+                    nang luong chinh, tap trung vao thit, ca hoac hai san
+                    duoc che bien da dang nhu nuong, xao, hap, kho.
+                </p>
+                <img class="food-image" src="./banh2.png" alt="">
+            </div>
+
+            <div class="class-item">
+                <div class="food-name">Mon trang mieng</div>
+                <p class="food-description">
+                    Mon trang mieng la mon an ngot hoac nhe dung sau bua
+                    an chinh nham ket thuc bua an mot cach tron ven. Cac
+                    mon pho bien gom banh, kem, trai cay, so co la hoac sua
+                    chua, tao cam giac hai long va thu gian.
+                </p>
+                <img class="food-image" src="./banh3.png" alt="">
+            </div>
+
+        </section>
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <p>&copy; 2025 Food Blog. All rights reserved.</p>
+        <div class="footer-item">
+            <a href="">Privacy</a>
+            <a href="">Terms</a>
+        </div>
+    </footer>
+
+</div>
+</body>
+</html>
